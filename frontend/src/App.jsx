@@ -1,21 +1,9 @@
-import { useState, useEffect } from "react"
+import CodeSubmitForm from "./CodeSubmitForm.jsx"; 
 
-function App() {
-  const [status, setStatus] = useState("checking...")
-
-  useEffect(() => {
-    fetch("http://localhost:8000/health")
-      .then(res => res.json())
-      .then(data => setStatus(data.status))
-      .catch(() => setStatus("backend not reachable"))
-  }, [])
-
+export default function App() {
   return (
-    <div style={{ padding: "2rem", fontFamily: "monospace" }}>
-      <h1>DebugMentor</h1>
-      <p>Backend status: <strong>{status}</strong></p>
+    <div>
+      <CodeSubmitForm />
     </div>
-  )
+  );
 }
-
-export default App
