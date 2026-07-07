@@ -1,0 +1,329 @@
+error_message,code,error_type,difficulty
+ZeroDivisionError: division by zero,result = 10 / 0,runtime_error,low
+IndexError: list index out of range,"arr = [1,2,3]
+print(arr[5])",runtime_error,low
+KeyError: 'name',"d = {""age"": 25}
+print(d[""name""])",runtime_error,low
+NameError: name 'x' is not defined,print(x),runtime_error,low
+AttributeError: 'NoneType' object has no attribute 'append',"lst = None
+lst.append(5)",runtime_error,medium
+ValueError: invalid literal for int() with base 10: 'abc',"num = int(""abc"")",runtime_error,low
+TypeError: 'NoneType' object is not subscriptable,"data = None
+print(data[0])",runtime_error,medium
+AttributeError: 'list' object has no attribute 'get',"lst = [1,2,3]
+lst.get(0)",runtime_error,low
+IndexError: string index out of range,"s = ""hi""
+print(s[10])",runtime_error,low
+KeyError: 0,"d = {""a"":1}
+print(d[0])",runtime_error,low
+ValueError: too many values to unpack (expected 2),"a, b = [1,2,3]",runtime_error,low
+ZeroDivisionError: modulo by zero,x = 10 % 0,runtime_error,low
+RecursionError: maximum recursion depth exceeded,"def f():
+    return f()
+f()",runtime_error,high
+AttributeError: 'int' object has no attribute 'append',"x = 5
+x.append(1)",runtime_error,low
+KeyError: 'user_id',"session = {}
+print(session[""user_id""])",runtime_error,low
+"ValueError: not enough values to unpack (expected 3, got 2)","a, b, c = [1, 2]",runtime_error,low
+IndexError: pop from empty list,"lst = []
+lst.pop()",runtime_error,low
+TypeError: 'int' object is not iterable,"for i in 5:
+    print(i)",runtime_error,low
+AttributeError: 'dict' object has no attribute 'append',"d = {}
+d.append(1)",runtime_error,low
+NameError: name 'total' is not defined,"def calc():
+    return total + 1",runtime_error,low
+ValueError: could not convert string to float: 'xyz',"x = float(""xyz"")",runtime_error,low
+IndexError: tuple index out of range,"t = (1,2)
+print(t[5])",runtime_error,low
+KeyError: 'email',"user = {""name"":""A""}
+email = user[""email""]",runtime_error,low
+AttributeError: module 'math' has no attribute 'suare',"import math
+math.suare(4)",runtime_error,low
+TypeError: unhashable type: 'list',"d = {}
+d[[1,2]] = ""a""",runtime_error,high
+StopIteration,"it = iter([])
+next(it)",runtime_error,high
+RuntimeError: dictionary changed size during iteration,"d = {""a"":1,""b"":2}
+for k in d:
+    del d[k]",runtime_error,high
+ValueError: min() arg is an empty sequence,min([]),runtime_error,low
+IndexError: list assignment index out of range,"lst = [1,2]
+lst[5] = 10",runtime_error,low
+AttributeError: 'str' object has no attribute 'add',"s = ""hi""
+s.add(""x"")",runtime_error,low
+TypeError: unsupported operand type(s) for +: 'int' and 'str',"x = 5 + ""5""",type_error,low
+"TypeError: can only concatenate str (not ""int"") to str","msg = ""Score: "" + 90",type_error,low
+TypeError: unsupported operand type(s) for -: 'str' and 'int',"x = ""10"" - 5",type_error,low
+TypeError: 'str' object cannot be interpreted as an integer,"for i in range(""5""):
+    print(i)",type_error,low
+"TypeError: list indices must be integers or slices, not str","arr = [1,2,3]
+print(arr[""0""])",type_error,low
+TypeError: 'int' object is not subscriptable,"x = 5
+print(x[0])",type_error,low
+TypeError: object of type 'int' has no len(),"x = 5
+print(len(x))",type_error,low
+TypeError: can't multiply sequence by non-int of type 'float',"lst = [1,2] * 2.5",type_error,low
+TypeError: 'float' object cannot be interpreted as an integer,arr = [0] * 3.5,type_error,low
+TypeError: unsupported operand type(s) for /: 'str' and 'int',"x = ""10"" / 2",type_error,low
+TypeError: unorderable types: str() > int(),"if ""5"" > 3:
+    print(""yes"")",type_error,low
+TypeError: 'bool' object is not callable,"x = True
+x()",type_error,low
+TypeError: 'function' object is not subscriptable,"def f(): pass
+print(f[0])",type_error,low
+TypeError: 'tuple' object does not support item assignment,"t = (1,2,3)
+t[0] = 10",type_error,low
+TypeError: cannot unpack non-iterable int object,"a, b = 5",type_error,low
+TypeError: 'set' object is not subscriptable,"s = {1,2,3}
+print(s[0])",type_error,low
+TypeError: descriptor 'append' requires a 'list' object but received a 'int',"list.append(5, 1)",type_error,high
+TypeError: string indices must be integers,"s = ""hello""
+print(s[""a""])",type_error,low
+TypeError: '<' not supported between instances of 'str' and 'int',"sorted([""a"", 3, ""b""])",type_error,low
+TypeError: unsupported operand type(s) for +=: 'int' and 'NoneType',"x = 5
+y = None
+x += y",type_error,medium
+"TypeError: can only concatenate list (not ""str"") to list","lst = [1,2] + ""3""",type_error,low
+TypeError: 'NoneType' object is not callable,"x = None
+x()",type_error,medium
+"TypeError: sequence item 0: expected str instance, int found","""-"".join([1,2,3])",type_error,medium
+TypeError: 'complex' object is not subscriptable,"c = 3+2j
+print(c[0])",type_error,low
+TypeError: unhashable type: 'dict',"s = {}
+s[{""a"":1}] = ""x""",type_error,high
+TypeError: cannot convert dictionary update sequence element #0 to a sequence,"dict([1,2,3])",type_error,high
+TypeError: '>' not supported between instances of 'NoneType' and 'int',"x = None
+if x > 5:
+    pass",type_error,medium
+TypeError: argument of type 'int' is not iterable,"x = 5
+if ""1"" in x:
+    pass",type_error,low
+TypeError: 'range' object doesn't support item deletion,"r = range(5)
+del r[0]",type_error,low
+TypeError: __init__() missing 1 required positional argument: 'name',"class A:
+    def __init__(self, name): pass
+A()",type_error,low
+SyntaxError: invalid syntax,"if x > 5
+    print(""hi"")",syntax_error,low
+SyntaxError: expected ':',"if x > 5
+    print(""hi"")",syntax_error,low
+SyntaxError: unexpected EOF while parsing,"print(""hello""",syntax_error,low
+SyntaxError: invalid token,x = 5$,syntax_error,low
+SyntaxError: cannot assign to operator,5 = x,syntax_error,low
+IndentationError: expected an indented block,"def f():
+print(""hi"")",syntax_error,low
+IndentationError: unexpected indent,"x = 5
+    y = 10",syntax_error,low
+SyntaxError: EOL while scanning string literal,"s = ""hello",syntax_error,low
+SyntaxError: missing parentheses in call to 'print',"print ""hello""",syntax_error,low
+IndentationError: unindent does not match any outer indentation level,"if True:
+    x = 1
+  y = 2",syntax_error,low
+SyntaxError: unmatched ')',"print(""hi""))",syntax_error,low
+SyntaxError: '(' was never closed,"print(""hi""",syntax_error,low
+SyntaxError: invalid syntax. Perhaps you forgot a comma?,lst = [1 2 3],syntax_error,low
+SyntaxError: cannot use assignment expressions with subscript,d[0] := 5,syntax_error,high
+SyntaxError: positional argument follows keyword argument,"f(x=1, 2)",syntax_error,medium
+SyntaxError: non-default argument follows default argument,"def f(a=1, b): pass",syntax_error,medium
+SyntaxError: 'return' outside function,return 5,syntax_error,low
+SyntaxError: 'break' outside loop,break,syntax_error,low
+SyntaxError: 'continue' not properly in loop,continue,syntax_error,low
+SyntaxError: invalid character in identifier,naive_var$ = 5,syntax_error,medium
+SyntaxError: f-string: expecting '}',"f""{x""",syntax_error,low
+SyntaxError: keyword argument repeated,"f(x=1, x=2)",syntax_error,low
+SyntaxError: multiple statements found while compiling a single statement,x = 1; y = 2,syntax_error,medium
+SyntaxError: 'else' block not connected to 'if',"else:
+    print(""hi"")",syntax_error,medium
+SyntaxError: Missing parentheses in call to 'exec',"exec ""code""",syntax_error,low
+ModuleNotFoundError: No module named 'pandas',import pandas,import_error,low
+ModuleNotFoundError: No module named 'numpy',import numpy,import_error,low
+ModuleNotFoundError: No module named 'requests',import requests,import_error,low
+ModuleNotFoundError: No module named 'sklearn',import sklearn,import_error,low
+ModuleNotFoundError: No module named 'fastapi',import fastapi,import_error,low
+ModuleNotFoundError: No module named 'flask',import flask,import_error,low
+ImportError: cannot import name 'DataFrame' from 'pandas',from pandas import DataFrame2,import_error,medium
+ImportError: cannot import name 'sqrt' from 'math',from math import sqrtt,import_error,medium
+ModuleNotFoundError: No module named 'utils',from utils import helper,import_error,low
+ImportError: attempted relative import with no known parent package,from .helper import func,import_error,high
+ImportError: cannot import name 'function' from partially initialized module (most likely due to a circular import),# module_a.py imports module_b.py which imports module_a.py,import_error,high
+ModuleNotFoundError: No module named 'app.routes',from app.routes import router,import_error,low
+ImportError: DLL load failed while importing _sqlite3,import sqlite3,import_error,high
+ModuleNotFoundError: No module named 'app'; 'app' is not a package,import app.models,import_error,medium
+ImportError: cannot import name 'Optional' from 'typing',from typing import Optionall,import_error,medium
+ModuleNotFoundError: No module named 'yaml',import yaml,import_error,low
+ImportError: No module named 'bs4',import bs4,import_error,low
+ImportError: cannot import name 'app' from 'main' (most likely due to a circular import),# main.py and routes.py import each other,import_error,high
+ModuleNotFoundError: No module named 'jwt',import jwt,import_error,low
+ImportError: cannot import name 'BaseModel' from 'pydantic',from pydantic import BaseModell,import_error,medium
+ModuleNotFoundError: No module named 'dotenv',import dotenv,import_error,low
+ImportError: libGL.so.1: cannot open shared object file,import cv2,import_error,high
+ModuleNotFoundError: No module named 'config',from config import settings,import_error,low
+ImportError: cannot import name 'joblib',from sklearn.externals import joblib,import_error,medium
+ModuleNotFoundError: No module named 'openai',import openai,import_error,low
+Function returns None instead of the sum,"def add(a, b):
+    a + b",logic_error,medium
+Loop skips the last element of the list,"for i in range(len(lst)-1):
+    print(lst[i])",logic_error,medium
+"Infinite loop, program never terminates","i = 0
+while i < 5:
+    print(i)",logic_error,high
+Output is always 0 regardless of input,"def square(x):
+    return 0",logic_error,medium
+Condition never evaluates to True,"x = 5
+if x == 6:
+    print(""yes"")",logic_error,high
+"Wrong variable used, result always uses first item","total = 0
+for item in lst:
+    total = lst[0]",logic_error,medium
+List not sorted in the expected order,lst.sort(reverse=False),logic_error,medium
+Recursive function never terminates,"def countdown(n):
+    print(n)
+    countdown(n-1)",logic_error,high
+Off-by-one: last valid index is being skipped,"for i in range(1, len(lst)):
+    print(lst[i])",logic_error,medium
+"Function returns wrong average, always too low",avg = sum(lst) // len(lst),logic_error,medium
+Duplicate items not being removed,"unique = []
+for x in lst:
+    if x in unique:
+        unique.append(x)",logic_error,high
+Counter always shows one less than expected,"count = 0
+for item in lst:
+    count += 1
+count -= 1",logic_error,medium
+Comparison always true even for unequal values,"if str(x) == str(y):
+    print(""equal"")",logic_error,high
+Function modifies the original list unexpectedly,"def add_item(item, lst=[]):
+    lst.append(item)
+    return lst",logic_error,high
+Accumulator resets on every loop iteration,"for item in lst:
+    total = 0
+    total += item",logic_error,medium
+Boolean logic returns True when it shouldn't,"if age > 18 or age < 65:
+    print(""eligible"")",logic_error,medium
+"Function checks wrong condition, always returns True","def is_even(n):
+    return n % 2 == 1",logic_error,medium
+Global variable not updating inside function,"count = 0
+def increment():
+    count += 1",logic_error,medium
+Filter returns empty list even though matches exist,result = [x for x in lst if x > 100],logic_error,high
+Percentage calculation always shows 0%,pct = (part / total) * 100,logic_error,medium
+"Wrong item returned, always picks the last one instead of highest","max_val = lst[0]
+for x in lst:
+    max_val = x",logic_error,medium
+String comparison fails despite values looking identical,"if name == "" John"":
+    print(""match"")",logic_error,medium
+Function returns before all items are processed,"def process(lst):
+    for item in lst:
+        return item",logic_error,medium
+Sorting works but original order changes unexpectedly elsewhere,sorted_list = lst.sort(),logic_error,medium
+"Wrong total, seems to double-count items","for item in lst:
+    total += item
+    total += item",logic_error,medium
+AttributeError: 'NoneType' object has no attribute 'text',"response = requests.get(url)
+data = response.find(""div"")
+print(data.text)",runtime_error,high
+KeyError: 'user_id',"config = {""settings"": {""theme"": ""dark""}}
+uid = config[""settings""][""user_id""]",runtime_error,medium
+IndexError: list index out of range,"matrix = [[1,2],[3,4]]
+for row in matrix:
+    print(row[5])",runtime_error,medium
+RuntimeError: maximum recursion depth exceeded while calling a Python object,"def factorial(n):
+    return n * factorial(n-1)",runtime_error,high
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'int',"def get_score():
+    pass
+total = get_score() + 10",type_error,medium
+TypeError: 'DataFrame' object is not callable,"import pandas as pd
+df = pd.DataFrame()
+df()",type_error,medium
+AttributeError: 'Series' object has no attribute 'lower',"import pandas as pd
+s = pd.Series([""A"",""B""])
+s.lower()",runtime_error,medium
+TypeError: object of type 'generator' has no len(),"gen = (x for x in range(5))
+print(len(gen))",type_error,high
+"ValueError: operands could not be broadcast together with shapes (3,) (2,)","import numpy as np
+a = np.array([1,2,3])
+b = np.array([1,2])
+a + b",runtime_error,high
+TypeError: unhashable type: 'numpy.ndarray',"import numpy as np
+d = {}
+d[np.array([1,2])] = ""x""",type_error,high
+ValueError: setting an array element with a sequence,"import numpy as np
+arr = np.array([1,2,3])
+arr[0] = [1,2]",runtime_error,high
+AttributeError: 'function' object has no attribute 'append',"def foo(): pass
+foo.append(1)",runtime_error,medium
+TypeError: can't compare offset-naive and offset-aware datetimes,"import datetime
+a = datetime.datetime.now()
+b = datetime.datetime.now(datetime.timezone.utc)
+a < b",type_error,high
+TypeError: 'NoneType' object is not iterable,"def get_items(): pass
+for item in get_items():
+    print(item)",type_error,medium
+OverflowError: math range error,"import math
+math.exp(1000)",runtime_error,medium
+TypeError: 'numpy.float64' object cannot be interpreted as an integer,"import numpy as np
+x = np.float64(3.0)
+for i in range(x):
+    print(i)",type_error,medium
+AttributeError: 'tuple' object has no attribute 'append',"t = (1,2)
+t.append(3)",runtime_error,low
+RecursionError: maximum recursion depth exceeded in comparison,"class Node:
+    def __eq__(self, other):
+        return self == other",runtime_error,high
+MemoryError: unable to allocate array,"import numpy as np
+arr = np.zeros((100000, 100000, 100000))",runtime_error,high
+"TypeError: __eq__ returned NotImplemented, falling back to identity comparison","class A:
+    def __eq__(self, other):
+        return NotImplemented
+A() == A()",type_error,high
+AttributeError: 'super' object has no attribute '__getattr__',"class A:
+    def __getattr__(self, name):
+        return super().__getattr__(name)",runtime_error,high
+RuntimeError: generator ignored GeneratorExit,"def gen():
+    try:
+        yield 1
+    except GeneratorExit:
+        yield 2",runtime_error,high
+TypeError: metaclass conflict: the metaclass of a derived class must be a subclass of the metaclasses of all its bases,"class A(metaclass=type): pass
+class B(metaclass=type): pass
+class C(A, B): pass",type_error,high
+ValueError: I/O operation on closed file,"f = open(""data.txt"")
+f.close()
+f.read()",runtime_error,high
+RuntimeError: dictionary keys changed during iteration,"d = {""a"": 1, ""b"": 2}
+for key in d.keys():
+    d[key + ""_new""] = 0",runtime_error,high
+TypeError: cannot pickle '_thread.lock' object,"import threading
+import pickle
+lock = threading.Lock()
+pickle.dumps(lock)",type_error,high
+Deeply nested function returns wrong value only for edge case inputs,"def process(data):
+    if len(data) > 0:
+        return data[0]
+    # missing else branch, returns None silently",logic_error,high
+Race condition causes inconsistent counter value across threads,"import threading
+counter = 0
+def increment():
+    global counter
+    counter += 1
+threads = [threading.Thread(target=increment) for _ in range(100)]",logic_error,high
+Memoized function returns stale cached result after input mutation,"cache = {}
+def process(lst):
+    key = str(lst)
+    if key in cache:
+        return cache[key]
+    lst.append(1)
+    cache[key] = sum(lst)
+    return cache[key]",logic_error,high
+TypeError: descriptor '__init__' of 'object' object needs an argument,"class A:
+    def __new__(cls):
+        return object.__init__(cls)",type_error,high
+ZeroDivisionError: float division by zero,"def normalize(values):
+    mean = sum(values) / len(values)
+    std = ((sum((x - mean)**2 for x in values)) / len(values)) ** 0.5
+    return [(x - mean) / std for x in values]",runtime_error,high
+Function silently returns cached result from previous call due to mutable default argument,"def track(item, seen=[]):
+    seen.append(item)
+    return seen",logic_error,high
